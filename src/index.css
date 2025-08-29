@@ -1,0 +1,72 @@
+/* ============= GLOBAL CSS =============== */
+
+*,
+::after,
+::before {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  font-size: 62.5%;
+
+  /* COLORS */
+
+  --white: #fff;
+  --black: #121212;
+  --purple-100: #dbd1fc;
+  --purple-500: #7551dc;
+  --yellow-100: #f9eee2;
+  --yellow-500: #ffcc6a;
+  --background: #f6f5f6;
+
+  /* FONT SIZE */
+  --font-62: 6.2rem;
+  --font-54: 5.4rem;
+  --font-46: 4.6rem;
+  --font-40: 4rem;
+  --font-36: 3.6rem;
+  --font-32: 3.2rem;
+  --font-28: 2.8rem;
+  --font-26: 2.6rem;
+  --font-18: 1.8rem;
+
+  /* FONT WEIGHT */
+  --weight-400: 400;
+  --weight-500: 500;
+
+  /* LETTER SPACING / SPACING*/
+  --spacing-0: 0;
+  --spacing-6: -6%;
+  --spacing-3: -3px;
+  --spacing-2: -2px;
+  --spacing-100: 0.8rem;
+  --spacing-16: 1.6rem;
+  --spacing-20: 2rem;
+  --spacing-24: 2.4rem;
+  --spacing-28: 2.8rem;
+  --spacing-30: 3rem;
+  --spacing-32: 3.2rem;
+  --spacing-36: 3.6rem;
+  --spacing-40: 4rem;
+  --spacing-48: 4.8rem;
+
+  /* REST OF THE VARS */
+  --max-width: 1500px;
+  --view-width: 90vw;
+  --radius: 1rem;
+}
+
+body {
+  font-family: "DM Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 500, 400;
+  font-style: normal;
+  background-color: var(--background);
+  padding: 3.2rem 0;
+  display: flex;
+  justify-content: center;
+  max-width: var(--max-width);
+  margin: 0 auto;
+}
